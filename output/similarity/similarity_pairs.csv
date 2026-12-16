@@ -1,0 +1,1042 @@
+﻿i,keyword_i,j,keyword_j,w
+AMD,AMD,asml,ASML,0.5
+AMD,AMD,Adobe,Adobe,0.5
+AMD,AMD,Apple,Apple,0.5
+AMD,AMD,broadcom,Broadcom,1.0
+AMD,AMD,cisco-systems,Cisco Systems,0.5
+AMD,AMD,ibm,IBM,0.5
+AMD,AMD,micron-technology,Micron Technology,1.0
+AMD,AMD,nec,NEC,0.5
+AMD,AMD,NVIDIA,NVIDIA,1.0
+AMD,AMD,oracle,Oracle,0.5
+AMD,AMD,palantir-technologies,Palantir Technologies,0.5
+AMD,AMD,sap,SAP,0.5
+AMD,AMD,tsmc,TSMC,1.0
+AMD,AMD,Uber,Uber,0.5
+AMD,AMD,intel,intel,1.0
+AMD,AMD,microsoft,microsoft,0.5
+AMD,AMD,advantest,アドバンテスト,0.5
+AMD,AMD,kioxia-holdings,キオクシア,1.0
+AMD,AMD,canon,キヤノン,0.5
+AMD,AMD,keyence,キーエンス,0.5
+AMD,AMD,SONY,ソニー,0.5
+AMD,AMD,disco,ディスコ,0.5
+AMD,AMD,fujitsu,富士通,0.5
+AMD,AMD,murata-manufacturing,村田製作所,0.5
+AMD,AMD,tokyo-electron,東京エレクトロン,0.5
+ANA,ANA,Caterpillar,Caterpillar,0.5
+ANA,ANA,general-electric,General Electric,0.5
+ANA,ANA,daikin,ダイキン,0.5
+ANA,ANA,fanuc,ファナック,0.5
+ANA,ANA,fujikura,フジクラ,0.5
+ANA,ANA,mitsui-and-co,三井物産,0.5
+ANA,ANA,mitsubishi-corporation,三菱商事,0.5
+ANA,ANA,mitsubishi-heavy-industries,三菱重工,0.5
+ANA,ANA,mitsubishi-electric,三菱電機,0.5
+ANA,ANA,marubeni,丸紅,0.5
+ANA,ANA,itochu-corporation,伊藤忠,0.5
+ANA,ANA,sumitomo-corporation,住友商事,0.5
+ANA,ANA,JAL,日本航空,1.0
+ANA,ANA,Hitachi,日立,0.5
+ANA,ANA,toyota-tsusho,豊田通商,0.5
+asml,ASML,broadcom,Broadcom,0.5
+asml,ASML,cisco-systems,Cisco Systems,0.5
+asml,ASML,ibm,IBM,0.5
+asml,ASML,micron-technology,Micron Technology,0.5
+asml,ASML,nec,NEC,0.5
+asml,ASML,oracle,Oracle,0.5
+asml,ASML,palantir-technologies,Palantir Technologies,0.5
+asml,ASML,sap,SAP,0.5
+asml,ASML,tsmc,TSMC,0.5
+asml,ASML,intel,intel,0.5
+asml,ASML,microsoft,microsoft,0.5
+asml,ASML,kioxia-holdings,キオクシア,0.5
+asml,ASML,canon,キヤノン,0.5
+asml,ASML,keyence,キーエンス,0.5
+asml,ASML,disco,ディスコ,1.0
+asml,ASML,fujitsu,富士通,0.5
+asml,ASML,murata-manufacturing,村田製作所,0.5
+asml,ASML,tokyo-electron,東京エレクトロン,1.0
+abbvie,AbbVie,astrazeneca,AstraZeneca,1.0
+abbvie,AbbVie,eli-lilly,Eli Lilly,1.0
+abbvie,AbbVie,hoya,HOYA,0.5
+abbvie,AbbVie,johnson-and-johnson,Johnson and Johnson,1.0
+abbvie,AbbVie,merck,Merck,1.0
+abbvie,AbbVie,novartis,Novartis,1.0
+abbvie,AbbVie,unitedhealth,UnitedHealth,0.5
+abbvie,AbbVie,chugai-pharmaceutical,中外製薬,1.0
+abbvie,AbbVie,takeda-pharmaceutical,武田薬品,0.5
+abbvie,AbbVie,daiichi-sankyo,第一三共,1.0
+Adobe,Adobe,asml,ASML,0.5
+Adobe,Adobe,Apple,Apple,0.5
+Adobe,Adobe,broadcom,Broadcom,0.5
+Adobe,Adobe,cisco-systems,Cisco Systems,0.5
+Adobe,Adobe,ibm,IBM,0.5
+Adobe,Adobe,micron-technology,Micron Technology,0.5
+Adobe,Adobe,nec,NEC,0.5
+Adobe,Adobe,NVIDIA,NVIDIA,0.5
+Adobe,Adobe,oracle,Oracle,0.5
+Adobe,Adobe,palantir-technologies,Palantir Technologies,0.5
+Adobe,Adobe,sap,SAP,1.0
+Adobe,Adobe,tsmc,TSMC,0.5
+Adobe,Adobe,Uber,Uber,1.0
+Adobe,Adobe,intel,intel,0.5
+Adobe,Adobe,microsoft,microsoft,0.5
+Adobe,Adobe,advantest,アドバンテスト,0.5
+Adobe,Adobe,kioxia-holdings,キオクシア,0.5
+Adobe,Adobe,canon,キヤノン,0.5
+Adobe,Adobe,keyence,キーエンス,0.5
+Adobe,Adobe,SONY,ソニー,0.5
+Adobe,Adobe,disco,ディスコ,0.5
+Adobe,Adobe,fujitsu,富士通,0.5
+Adobe,Adobe,murata-manufacturing,村田製作所,0.5
+Adobe,Adobe,tokyo-electron,東京エレクトロン,0.5
+alibaba,Alibaba,home-depot,Home Depot,0.5
+alibaba,Alibaba,amazon,amazon,1.0
+alibaba,Alibaba,tesla,tesla,0.5
+alibaba,Alibaba,sukiya,すき家,0.5
+alibaba,Alibaba,oriental-land,オリエンタルランド,0.5
+alibaba,Alibaba,denso,デンソー,0.5
+alibaba,Alibaba,fastretailing,ファーストリテイリング,0.5
+alibaba,Alibaba,bridgestone,ブリヂストン,0.5
+alibaba,Alibaba,sumitomo-electric,住友電気工業,0.5
+Alphabet,Alphabet,kddi,KDDI,0.5
+Alphabet,Alphabet,TBS,TBS,0.5
+Alphabet,Alphabet,walt-disney,Walt Disney,0.5
+Alphabet,Alphabet,meta,meta,1.0
+Alphabet,Alphabet,netflix,netflix,0.5
+Alphabet,Alphabet,KONAMI,コナミ,0.5
+Alphabet,Alphabet,SEGA,セガ,0.5
+Alphabet,Alphabet,softbank,ソフトバンク,0.5
+Alphabet,Alphabet,softbank-group,ソフトバンクグループ,0.5
+Alphabet,Alphabet,EX,テレ朝,0.5
+Alphabet,Alphabet,TX,テレ東,0.5
+Alphabet,Alphabet,docomo,ドコモ,0.5
+Alphabet,Alphabet,fujiTV,フジテレビ,0.5
+Alphabet,Alphabet,recruit,リクルート,1.0
+Alphabet,Alphabet,NINTENDO,任天堂,0.5
+Alphabet,Alphabet,NTV,日テレ,0.5
+american-express,American Express,bank-of-america,Bank of America,0.5
+american-express,American Express,berkshire-hathaway,Berkshire Hathaway,0.5
+american-express,American Express,goldman-sachs,Goldman Sachs,0.5
+american-express,American Express,hsbc,HSBC,0.5
+american-express,American Express,jpmorgan-chase,JPMorgan Chase,0.5
+american-express,American Express,msad-insurance-group,MS AD,0.5
+american-express,American Express,morgan-stanley,Morgan Stanley,0.5
+american-express,American Express,wells-fargo,Wells Fargo,0.5
+american-express,American Express,visa,visa,1.0
+american-express,American Express,mizuho,みずほ,0.5
+american-express,American Express,japan-post-bank,ゆうちょ銀行,0.5
+american-express,American Express,smbc,三井住友,0.5
+american-express,American Express,daiwa,大和証券,0.5
+american-express,American Express,tokio-marine,東京海上,0.5
+american-express,American Express,matsui,松井証券,0.5
+american-express,American Express,nomura,野村證券,0.5
+Apple,Apple,asml,ASML,0.5
+Apple,Apple,broadcom,Broadcom,0.5
+Apple,Apple,cisco-systems,Cisco Systems,0.5
+Apple,Apple,ibm,IBM,0.5
+Apple,Apple,micron-technology,Micron Technology,0.5
+Apple,Apple,nec,NEC,0.5
+Apple,Apple,NVIDIA,NVIDIA,0.5
+Apple,Apple,oracle,Oracle,0.5
+Apple,Apple,palantir-technologies,Palantir Technologies,0.5
+Apple,Apple,sap,SAP,0.5
+Apple,Apple,tsmc,TSMC,0.5
+Apple,Apple,Uber,Uber,0.5
+Apple,Apple,intel,intel,0.5
+Apple,Apple,microsoft,microsoft,0.5
+Apple,Apple,advantest,アドバンテスト,0.5
+Apple,Apple,kioxia-holdings,キオクシア,0.5
+Apple,Apple,canon,キヤノン,0.5
+Apple,Apple,keyence,キーエンス,0.5
+Apple,Apple,SONY,ソニー,1.0
+Apple,Apple,disco,ディスコ,0.5
+Apple,Apple,fujitsu,富士通,0.5
+Apple,Apple,murata-manufacturing,村田製作所,0.5
+Apple,Apple,tokyo-electron,東京エレクトロン,0.5
+astrazeneca,AstraZeneca,eli-lilly,Eli Lilly,1.0
+astrazeneca,AstraZeneca,hoya,HOYA,0.5
+astrazeneca,AstraZeneca,johnson-and-johnson,Johnson and Johnson,1.0
+astrazeneca,AstraZeneca,merck,Merck,1.0
+astrazeneca,AstraZeneca,novartis,Novartis,1.0
+astrazeneca,AstraZeneca,unitedhealth,UnitedHealth,0.5
+astrazeneca,AstraZeneca,chugai-pharmaceutical,中外製薬,1.0
+astrazeneca,AstraZeneca,takeda-pharmaceutical,武田薬品,0.5
+astrazeneca,AstraZeneca,daiichi-sankyo,第一三共,1.0
+bank-of-america,Bank of America,berkshire-hathaway,Berkshire Hathaway,0.5
+bank-of-america,Bank of America,goldman-sachs,Goldman Sachs,0.5
+bank-of-america,Bank of America,hsbc,HSBC,1.0
+bank-of-america,Bank of America,jpmorgan-chase,JPMorgan Chase,1.0
+bank-of-america,Bank of America,msad-insurance-group,MS AD,0.5
+bank-of-america,Bank of America,morgan-stanley,Morgan Stanley,0.5
+bank-of-america,Bank of America,wells-fargo,Wells Fargo,1.0
+bank-of-america,Bank of America,visa,visa,0.5
+bank-of-america,Bank of America,mizuho,みずほ,0.5
+bank-of-america,Bank of America,japan-post-bank,ゆうちょ銀行,0.5
+bank-of-america,Bank of America,smbc,三井住友,1.0
+bank-of-america,Bank of America,daiwa,大和証券,0.5
+bank-of-america,Bank of America,tokio-marine,東京海上,0.5
+bank-of-america,Bank of America,matsui,松井証券,0.5
+bank-of-america,Bank of America,nomura,野村證券,0.5
+berkshire-hathaway,Berkshire Hathaway,goldman-sachs,Goldman Sachs,0.5
+berkshire-hathaway,Berkshire Hathaway,hsbc,HSBC,0.5
+berkshire-hathaway,Berkshire Hathaway,jpmorgan-chase,JPMorgan Chase,0.5
+berkshire-hathaway,Berkshire Hathaway,msad-insurance-group,MS AD,0.5
+berkshire-hathaway,Berkshire Hathaway,morgan-stanley,Morgan Stanley,0.5
+berkshire-hathaway,Berkshire Hathaway,wells-fargo,Wells Fargo,0.5
+berkshire-hathaway,Berkshire Hathaway,visa,visa,0.5
+berkshire-hathaway,Berkshire Hathaway,mizuho,みずほ,0.5
+berkshire-hathaway,Berkshire Hathaway,japan-post-bank,ゆうちょ銀行,0.5
+berkshire-hathaway,Berkshire Hathaway,smbc,三井住友,0.5
+berkshire-hathaway,Berkshire Hathaway,daiwa,大和証券,0.5
+berkshire-hathaway,Berkshire Hathaway,tokio-marine,東京海上,0.5
+berkshire-hathaway,Berkshire Hathaway,matsui,松井証券,0.5
+berkshire-hathaway,Berkshire Hathaway,nomura,野村證券,0.5
+broadcom,Broadcom,cisco-systems,Cisco Systems,0.5
+broadcom,Broadcom,ibm,IBM,0.5
+broadcom,Broadcom,micron-technology,Micron Technology,1.0
+broadcom,Broadcom,nec,NEC,0.5
+broadcom,Broadcom,oracle,Oracle,0.5
+broadcom,Broadcom,palantir-technologies,Palantir Technologies,0.5
+broadcom,Broadcom,sap,SAP,0.5
+broadcom,Broadcom,tsmc,TSMC,1.0
+broadcom,Broadcom,intel,intel,1.0
+broadcom,Broadcom,microsoft,microsoft,0.5
+broadcom,Broadcom,kioxia-holdings,キオクシア,1.0
+broadcom,Broadcom,canon,キヤノン,0.5
+broadcom,Broadcom,keyence,キーエンス,0.5
+broadcom,Broadcom,disco,ディスコ,0.5
+broadcom,Broadcom,fujitsu,富士通,0.5
+broadcom,Broadcom,murata-manufacturing,村田製作所,0.5
+broadcom,Broadcom,tokyo-electron,東京エレクトロン,0.5
+Caterpillar,Caterpillar,general-electric,General Electric,0.5
+Caterpillar,Caterpillar,daikin,ダイキン,0.5
+Caterpillar,Caterpillar,fanuc,ファナック,0.5
+Caterpillar,Caterpillar,fujikura,フジクラ,0.5
+Caterpillar,Caterpillar,mitsui-and-co,三井物産,0.5
+Caterpillar,Caterpillar,mitsubishi-corporation,三菱商事,0.5
+Caterpillar,Caterpillar,mitsubishi-heavy-industries,三菱重工,0.5
+Caterpillar,Caterpillar,mitsubishi-electric,三菱電機,0.5
+Caterpillar,Caterpillar,marubeni,丸紅,0.5
+Caterpillar,Caterpillar,itochu-corporation,伊藤忠,0.5
+Caterpillar,Caterpillar,sumitomo-corporation,住友商事,0.5
+Caterpillar,Caterpillar,JAL,日本航空,0.5
+Caterpillar,Caterpillar,Hitachi,日立,0.5
+Caterpillar,Caterpillar,toyota-tsusho,豊田通商,0.5
+Chevron,Chevron,Exxon,Exxon,1.0
+Chevron,Chevron,shell,Shell,1.0
+cisco-systems,Cisco Systems,ibm,IBM,0.5
+cisco-systems,Cisco Systems,micron-technology,Micron Technology,0.5
+cisco-systems,Cisco Systems,nec,NEC,0.5
+cisco-systems,Cisco Systems,oracle,Oracle,0.5
+cisco-systems,Cisco Systems,palantir-technologies,Palantir Technologies,0.5
+cisco-systems,Cisco Systems,sap,SAP,0.5
+cisco-systems,Cisco Systems,tsmc,TSMC,0.5
+cisco-systems,Cisco Systems,intel,intel,0.5
+cisco-systems,Cisco Systems,microsoft,microsoft,0.5
+cisco-systems,Cisco Systems,kioxia-holdings,キオクシア,0.5
+cisco-systems,Cisco Systems,keyence,キーエンス,0.5
+cisco-systems,Cisco Systems,disco,ディスコ,0.5
+cisco-systems,Cisco Systems,fujitsu,富士通,0.5
+cisco-systems,Cisco Systems,murata-manufacturing,村田製作所,0.5
+cisco-systems,Cisco Systems,tokyo-electron,東京エレクトロン,0.5
+coca-cola,Coca Cola,japan-tobacco,JT,0.5
+coca-cola,Coca Cola,pepsico,PepsiCo,1.0
+coca-cola,Coca Cola,procter-and-gamble,Procter Gamble,0.5
+coca-cola,Coca Cola,costco,costco,0.5
+coca-cola,Coca Cola,walmart,walmart,0.5
+coca-cola,Coca Cola,ito-yokado,イトーヨーカドー,0.5
+coca-cola,Coca Cola,seven-eleven,セブンイレブン,0.5
+eli-lilly,Eli Lilly,hoya,HOYA,0.5
+eli-lilly,Eli Lilly,johnson-and-johnson,Johnson and Johnson,1.0
+eli-lilly,Eli Lilly,merck,Merck,1.0
+eli-lilly,Eli Lilly,novartis,Novartis,1.0
+eli-lilly,Eli Lilly,unitedhealth,UnitedHealth,0.5
+eli-lilly,Eli Lilly,takeda-pharmaceutical,武田薬品,0.5
+Exxon,Exxon,shell,Shell,1.0
+general-electric,General Electric,mitsui-and-co,三井物産,0.5
+general-electric,General Electric,mitsubishi-corporation,三菱商事,0.5
+general-electric,General Electric,mitsubishi-heavy-industries,三菱重工,0.5
+general-electric,General Electric,mitsubishi-electric,三菱電機,0.5
+general-electric,General Electric,marubeni,丸紅,0.5
+general-electric,General Electric,itochu-corporation,伊藤忠,0.5
+general-electric,General Electric,sumitomo-corporation,住友商事,0.5
+general-electric,General Electric,toyota-tsusho,豊田通商,0.5
+goldman-sachs,Goldman Sachs,hsbc,HSBC,0.5
+goldman-sachs,Goldman Sachs,jpmorgan-chase,JPMorgan Chase,0.5
+goldman-sachs,Goldman Sachs,msad-insurance-group,MS AD,0.5
+goldman-sachs,Goldman Sachs,morgan-stanley,Morgan Stanley,1.0
+goldman-sachs,Goldman Sachs,wells-fargo,Wells Fargo,0.5
+goldman-sachs,Goldman Sachs,visa,visa,0.5
+goldman-sachs,Goldman Sachs,mizuho,みずほ,0.5
+goldman-sachs,Goldman Sachs,japan-post-bank,ゆうちょ銀行,0.5
+goldman-sachs,Goldman Sachs,smbc,三井住友,0.5
+goldman-sachs,Goldman Sachs,tokio-marine,東京海上,0.5
+goldman-sachs,Goldman Sachs,matsui,松井証券,1.0
+goldman-sachs,Goldman Sachs,nomura,野村證券,1.0
+HONDA-US,HONDA,alibaba,Alibaba,0.5
+HONDA-US,HONDA,home-depot,Home Depot,0.5
+HONDA-US,HONDA,McDonald,McDonald,0.5
+HONDA-US,HONDA,NISSAN-US,NISSAN,1.0
+HONDA-US,HONDA,Starbucks,Starbucks,0.5
+HONDA-US,HONDA,TOYOTA-US,TOYOTA,1.0
+HONDA-US,HONDA,amazon,amazon,0.5
+HONDA-US,HONDA,tesla,tesla,1.0
+HONDA-US,HONDA,sukiya,すき家,0.5
+HONDA-US,HONDA,aeon,イオン,0.5
+HONDA-US,HONDA,oriental-land,オリエンタルランド,0.5
+HONDA-US,HONDA,denso,デンソー,0.5
+HONDA-US,HONDA,TOYOTA,トヨタ,1.0
+HONDA-US,HONDA,fastretailing,ファーストリテイリング,0.5
+HONDA-US,HONDA,bridgestone,ブリヂストン,0.5
+HONDA-US,HONDA,sumitomo-electric,住友電気工業,0.5
+HONDA-US,HONDA,NISSAN,日産,1.0
+hoya,HOYA,johnson-and-johnson,Johnson and Johnson,0.5
+hoya,HOYA,merck,Merck,0.5
+hoya,HOYA,novartis,Novartis,0.5
+hoya,HOYA,unitedhealth,UnitedHealth,0.5
+hoya,HOYA,takeda-pharmaceutical,武田薬品,0.5
+hsbc,HSBC,jpmorgan-chase,JPMorgan Chase,1.0
+hsbc,HSBC,msad-insurance-group,MS AD,0.5
+hsbc,HSBC,morgan-stanley,Morgan Stanley,0.5
+hsbc,HSBC,wells-fargo,Wells Fargo,1.0
+hsbc,HSBC,visa,visa,0.5
+hsbc,HSBC,mizuho,みずほ,0.5
+hsbc,HSBC,japan-post-bank,ゆうちょ銀行,0.5
+hsbc,HSBC,smbc,三井住友,1.0
+hsbc,HSBC,tokio-marine,東京海上,0.5
+hsbc,HSBC,matsui,松井証券,0.5
+hsbc,HSBC,nomura,野村證券,0.5
+home-depot,Home Depot,tesla,tesla,0.5
+home-depot,Home Depot,sukiya,すき家,0.5
+home-depot,Home Depot,oriental-land,オリエンタルランド,0.5
+home-depot,Home Depot,sumitomo-electric,住友電気工業,0.5
+ibm,IBM,micron-technology,Micron Technology,0.5
+ibm,IBM,nec,NEC,1.0
+ibm,IBM,oracle,Oracle,0.5
+ibm,IBM,palantir-technologies,Palantir Technologies,0.5
+ibm,IBM,sap,SAP,0.5
+ibm,IBM,tsmc,TSMC,0.5
+ibm,IBM,intel,intel,0.5
+ibm,IBM,microsoft,microsoft,0.5
+ibm,IBM,kioxia-holdings,キオクシア,0.5
+ibm,IBM,keyence,キーエンス,0.5
+ibm,IBM,murata-manufacturing,村田製作所,0.5
+ibm,IBM,tokyo-electron,東京エレクトロン,0.5
+jpmorgan-chase,JPMorgan Chase,msad-insurance-group,MS AD,0.5
+jpmorgan-chase,JPMorgan Chase,morgan-stanley,Morgan Stanley,0.5
+jpmorgan-chase,JPMorgan Chase,wells-fargo,Wells Fargo,1.0
+jpmorgan-chase,JPMorgan Chase,visa,visa,0.5
+jpmorgan-chase,JPMorgan Chase,mizuho,みずほ,0.5
+jpmorgan-chase,JPMorgan Chase,smbc,三井住友,1.0
+jpmorgan-chase,JPMorgan Chase,tokio-marine,東京海上,0.5
+jpmorgan-chase,JPMorgan Chase,matsui,松井証券,0.5
+jpmorgan-chase,JPMorgan Chase,nomura,野村證券,0.5
+japan-tobacco,JT,pepsico,PepsiCo,0.5
+japan-tobacco,JT,procter-and-gamble,Procter Gamble,0.5
+japan-tobacco,JT,walmart,walmart,0.5
+japan-tobacco,JT,seven-eleven,セブンイレブン,0.5
+johnson-and-johnson,Johnson and Johnson,merck,Merck,1.0
+johnson-and-johnson,Johnson and Johnson,novartis,Novartis,1.0
+johnson-and-johnson,Johnson and Johnson,unitedhealth,UnitedHealth,0.5
+johnson-and-johnson,Johnson and Johnson,takeda-pharmaceutical,武田薬品,0.5
+kddi,KDDI,walt-disney,Walt Disney,0.5
+kddi,KDDI,meta,meta,0.5
+kddi,KDDI,netflix,netflix,0.5
+kddi,KDDI,softbank,ソフトバンク,1.0
+kddi,KDDI,softbank-group,ソフトバンクグループ,1.0
+kddi,KDDI,recruit,リクルート,0.5
+msad-insurance-group,MS AD,wells-fargo,Wells Fargo,0.5
+msad-insurance-group,MS AD,visa,visa,0.5
+msad-insurance-group,MS AD,smbc,三井住友,0.5
+msad-insurance-group,MS AD,tokio-marine,東京海上,1.0
+msad-insurance-group,MS AD,nomura,野村證券,0.5
+Mastercard,Mastercard,american-express,American Express,1.0
+Mastercard,Mastercard,bank-of-america,Bank of America,0.5
+Mastercard,Mastercard,berkshire-hathaway,Berkshire Hathaway,0.5
+Mastercard,Mastercard,goldman-sachs,Goldman Sachs,0.5
+Mastercard,Mastercard,hsbc,HSBC,0.5
+Mastercard,Mastercard,jpmorgan-chase,JPMorgan Chase,0.5
+Mastercard,Mastercard,msad-insurance-group,MS AD,0.5
+Mastercard,Mastercard,morgan-stanley,Morgan Stanley,0.5
+Mastercard,Mastercard,SBI,SBI証券,0.5
+Mastercard,Mastercard,UFJ,UFJ,0.5
+Mastercard,Mastercard,wells-fargo,Wells Fargo,0.5
+Mastercard,Mastercard,visa,visa,1.0
+Mastercard,Mastercard,mizuho,みずほ,0.5
+Mastercard,Mastercard,japan-post-bank,ゆうちょ銀行,0.5
+Mastercard,Mastercard,smbc,三井住友,0.5
+Mastercard,Mastercard,daiwa,大和証券,0.5
+Mastercard,Mastercard,tokio-marine,東京海上,0.5
+Mastercard,Mastercard,matsui,松井証券,0.5
+Mastercard,Mastercard,nomura,野村證券,0.5
+McDonald,McDonald,alibaba,Alibaba,0.5
+McDonald,McDonald,home-depot,Home Depot,0.5
+McDonald,McDonald,NISSAN-US,NISSAN,0.5
+McDonald,McDonald,Starbucks,Starbucks,1.0
+McDonald,McDonald,TOYOTA-US,TOYOTA,0.5
+McDonald,McDonald,amazon,amazon,0.5
+McDonald,McDonald,tesla,tesla,0.5
+McDonald,McDonald,sukiya,すき家,1.0
+McDonald,McDonald,aeon,イオン,0.5
+McDonald,McDonald,oriental-land,オリエンタルランド,0.5
+McDonald,McDonald,denso,デンソー,0.5
+McDonald,McDonald,TOYOTA,トヨタ,0.5
+McDonald,McDonald,fastretailing,ファーストリテイリング,0.5
+McDonald,McDonald,bridgestone,ブリヂストン,0.5
+McDonald,McDonald,sumitomo-electric,住友電気工業,0.5
+McDonald,McDonald,NISSAN,日産,0.5
+merck,Merck,novartis,Novartis,1.0
+merck,Merck,unitedhealth,UnitedHealth,0.5
+merck,Merck,takeda-pharmaceutical,武田薬品,0.5
+micron-technology,Micron Technology,nec,NEC,0.5
+micron-technology,Micron Technology,oracle,Oracle,0.5
+micron-technology,Micron Technology,palantir-technologies,Palantir Technologies,0.5
+micron-technology,Micron Technology,sap,SAP,0.5
+micron-technology,Micron Technology,tsmc,TSMC,1.0
+micron-technology,Micron Technology,microsoft,microsoft,0.5
+micron-technology,Micron Technology,murata-manufacturing,村田製作所,0.5
+micron-technology,Micron Technology,tokyo-electron,東京エレクトロン,0.5
+morgan-stanley,Morgan Stanley,msad-insurance-group,MS AD,0.5
+morgan-stanley,Morgan Stanley,wells-fargo,Wells Fargo,0.5
+morgan-stanley,Morgan Stanley,visa,visa,0.5
+morgan-stanley,Morgan Stanley,smbc,三井住友,0.5
+morgan-stanley,Morgan Stanley,tokio-marine,東京海上,0.5
+morgan-stanley,Morgan Stanley,nomura,野村證券,1.0
+nec,NEC,oracle,Oracle,0.5
+nec,NEC,palantir-technologies,Palantir Technologies,0.5
+nec,NEC,sap,SAP,0.5
+nec,NEC,tsmc,TSMC,0.5
+nec,NEC,tokyo-electron,東京エレクトロン,0.5
+NISSAN-US,NISSAN,alibaba,Alibaba,0.5
+NISSAN-US,NISSAN,home-depot,Home Depot,0.5
+NISSAN-US,NISSAN,Starbucks,Starbucks,0.5
+NISSAN-US,NISSAN,TOYOTA-US,TOYOTA,1.0
+NISSAN-US,NISSAN,amazon,amazon,0.5
+NISSAN-US,NISSAN,tesla,tesla,1.0
+NISSAN-US,NISSAN,sukiya,すき家,0.5
+NISSAN-US,NISSAN,aeon,イオン,0.5
+NISSAN-US,NISSAN,oriental-land,オリエンタルランド,0.5
+NISSAN-US,NISSAN,denso,デンソー,0.5
+NISSAN-US,NISSAN,TOYOTA,トヨタ,1.0
+NISSAN-US,NISSAN,fastretailing,ファーストリテイリング,0.5
+NISSAN-US,NISSAN,bridgestone,ブリヂストン,0.5
+NISSAN-US,NISSAN,sumitomo-electric,住友電気工業,0.5
+NVIDIA,NVIDIA,asml,ASML,0.5
+NVIDIA,NVIDIA,broadcom,Broadcom,1.0
+NVIDIA,NVIDIA,cisco-systems,Cisco Systems,0.5
+NVIDIA,NVIDIA,ibm,IBM,0.5
+NVIDIA,NVIDIA,micron-technology,Micron Technology,1.0
+NVIDIA,NVIDIA,nec,NEC,0.5
+NVIDIA,NVIDIA,oracle,Oracle,0.5
+NVIDIA,NVIDIA,palantir-technologies,Palantir Technologies,0.5
+NVIDIA,NVIDIA,sap,SAP,0.5
+NVIDIA,NVIDIA,tsmc,TSMC,1.0
+NVIDIA,NVIDIA,Uber,Uber,0.5
+NVIDIA,NVIDIA,intel,intel,1.0
+NVIDIA,NVIDIA,microsoft,microsoft,0.5
+NVIDIA,NVIDIA,advantest,アドバンテスト,0.5
+NVIDIA,NVIDIA,kioxia-holdings,キオクシア,1.0
+NVIDIA,NVIDIA,canon,キヤノン,0.5
+NVIDIA,NVIDIA,keyence,キーエンス,0.5
+NVIDIA,NVIDIA,SONY,ソニー,0.5
+NVIDIA,NVIDIA,disco,ディスコ,0.5
+NVIDIA,NVIDIA,fujitsu,富士通,0.5
+NVIDIA,NVIDIA,murata-manufacturing,村田製作所,0.5
+NVIDIA,NVIDIA,tokyo-electron,東京エレクトロン,0.5
+novartis,Novartis,unitedhealth,UnitedHealth,0.5
+novartis,Novartis,takeda-pharmaceutical,武田薬品,0.5
+oracle,Oracle,palantir-technologies,Palantir Technologies,1.0
+oracle,Oracle,sap,SAP,0.5
+oracle,Oracle,tsmc,TSMC,0.5
+oracle,Oracle,tokyo-electron,東京エレクトロン,0.5
+palantir-technologies,Palantir Technologies,sap,SAP,0.5
+palantir-technologies,Palantir Technologies,tsmc,TSMC,0.5
+palantir-technologies,Palantir Technologies,tokyo-electron,東京エレクトロン,0.5
+pepsico,PepsiCo,procter-and-gamble,Procter Gamble,0.5
+pepsico,PepsiCo,walmart,walmart,0.5
+pepsico,PepsiCo,seven-eleven,セブンイレブン,0.5
+procter-and-gamble,Procter Gamble,walmart,walmart,0.5
+procter-and-gamble,Procter Gamble,seven-eleven,セブンイレブン,0.5
+sap,SAP,tsmc,TSMC,0.5
+sap,SAP,tokyo-electron,東京エレクトロン,0.5
+SBI,SBI証券,american-express,American Express,0.5
+SBI,SBI証券,bank-of-america,Bank of America,0.5
+SBI,SBI証券,berkshire-hathaway,Berkshire Hathaway,0.5
+SBI,SBI証券,goldman-sachs,Goldman Sachs,0.5
+SBI,SBI証券,hsbc,HSBC,0.5
+SBI,SBI証券,jpmorgan-chase,JPMorgan Chase,0.5
+SBI,SBI証券,msad-insurance-group,MS AD,0.5
+SBI,SBI証券,morgan-stanley,Morgan Stanley,0.5
+SBI,SBI証券,UFJ,UFJ,0.5
+SBI,SBI証券,wells-fargo,Wells Fargo,0.5
+SBI,SBI証券,visa,visa,0.5
+SBI,SBI証券,mizuho,みずほ,0.5
+SBI,SBI証券,japan-post-bank,ゆうちょ銀行,0.5
+SBI,SBI証券,smbc,三井住友,0.5
+SBI,SBI証券,daiwa,大和証券,0.5
+SBI,SBI証券,tokio-marine,東京海上,0.5
+SBI,SBI証券,matsui,松井証券,0.5
+SBI,SBI証券,nomura,野村證券,0.5
+Starbucks,Starbucks,alibaba,Alibaba,0.5
+Starbucks,Starbucks,home-depot,Home Depot,0.5
+Starbucks,Starbucks,TOYOTA-US,TOYOTA,0.5
+Starbucks,Starbucks,amazon,amazon,0.5
+Starbucks,Starbucks,tesla,tesla,0.5
+Starbucks,Starbucks,sukiya,すき家,1.0
+Starbucks,Starbucks,aeon,イオン,0.5
+Starbucks,Starbucks,oriental-land,オリエンタルランド,0.5
+Starbucks,Starbucks,denso,デンソー,0.5
+Starbucks,Starbucks,TOYOTA,トヨタ,0.5
+Starbucks,Starbucks,fastretailing,ファーストリテイリング,0.5
+Starbucks,Starbucks,bridgestone,ブリヂストン,0.5
+Starbucks,Starbucks,sumitomo-electric,住友電気工業,0.5
+TBS,TBS,kddi,KDDI,0.5
+TBS,TBS,walt-disney,Walt Disney,0.5
+TBS,TBS,google,google,0.5
+TBS,TBS,meta,meta,0.5
+TBS,TBS,netflix,netflix,0.5
+TBS,TBS,softbank,ソフトバンク,0.5
+TBS,TBS,softbank-group,ソフトバンクグループ,0.5
+TBS,TBS,TX,テレ東,1.0
+TBS,TBS,docomo,ドコモ,0.5
+TBS,TBS,fujiTV,フジテレビ,1.0
+TBS,TBS,recruit,リクルート,0.5
+TOYOTA-US,TOYOTA,alibaba,Alibaba,0.5
+TOYOTA-US,TOYOTA,home-depot,Home Depot,0.5
+TOYOTA-US,TOYOTA,amazon,amazon,0.5
+TOYOTA-US,TOYOTA,tesla,tesla,1.0
+TOYOTA-US,TOYOTA,sukiya,すき家,0.5
+TOYOTA-US,TOYOTA,aeon,イオン,0.5
+TOYOTA-US,TOYOTA,oriental-land,オリエンタルランド,0.5
+TOYOTA-US,TOYOTA,denso,デンソー,0.5
+TOYOTA-US,TOYOTA,fastretailing,ファーストリテイリング,0.5
+TOYOTA-US,TOYOTA,bridgestone,ブリヂストン,0.5
+TOYOTA-US,TOYOTA,sumitomo-electric,住友電気工業,0.5
+UFJ,UFJ,american-express,American Express,0.5
+UFJ,UFJ,bank-of-america,Bank of America,1.0
+UFJ,UFJ,berkshire-hathaway,Berkshire Hathaway,0.5
+UFJ,UFJ,goldman-sachs,Goldman Sachs,0.5
+UFJ,UFJ,hsbc,HSBC,1.0
+UFJ,UFJ,jpmorgan-chase,JPMorgan Chase,1.0
+UFJ,UFJ,msad-insurance-group,MS AD,0.5
+UFJ,UFJ,morgan-stanley,Morgan Stanley,0.5
+UFJ,UFJ,wells-fargo,Wells Fargo,1.0
+UFJ,UFJ,visa,visa,0.5
+UFJ,UFJ,mizuho,みずほ,0.5
+UFJ,UFJ,japan-post-bank,ゆうちょ銀行,0.5
+UFJ,UFJ,smbc,三井住友,1.0
+UFJ,UFJ,daiwa,大和証券,0.5
+UFJ,UFJ,tokio-marine,東京海上,0.5
+UFJ,UFJ,matsui,松井証券,0.5
+UFJ,UFJ,nomura,野村證券,0.5
+Uber,Uber,asml,ASML,0.5
+Uber,Uber,broadcom,Broadcom,0.5
+Uber,Uber,cisco-systems,Cisco Systems,0.5
+Uber,Uber,ibm,IBM,0.5
+Uber,Uber,micron-technology,Micron Technology,0.5
+Uber,Uber,nec,NEC,0.5
+Uber,Uber,oracle,Oracle,0.5
+Uber,Uber,palantir-technologies,Palantir Technologies,0.5
+Uber,Uber,sap,SAP,1.0
+Uber,Uber,tsmc,TSMC,0.5
+Uber,Uber,intel,intel,0.5
+Uber,Uber,microsoft,microsoft,0.5
+Uber,Uber,advantest,アドバンテスト,0.5
+Uber,Uber,kioxia-holdings,キオクシア,0.5
+Uber,Uber,canon,キヤノン,0.5
+Uber,Uber,keyence,キーエンス,0.5
+Uber,Uber,disco,ディスコ,0.5
+Uber,Uber,fujitsu,富士通,0.5
+Uber,Uber,murata-manufacturing,村田製作所,0.5
+Uber,Uber,tokyo-electron,東京エレクトロン,0.5
+amazon,amazon,home-depot,Home Depot,0.5
+amazon,amazon,tesla,tesla,0.5
+amazon,amazon,sukiya,すき家,0.5
+amazon,amazon,oriental-land,オリエンタルランド,0.5
+amazon,amazon,denso,デンソー,0.5
+amazon,amazon,fastretailing,ファーストリテイリング,0.5
+amazon,amazon,bridgestone,ブリヂストン,0.5
+amazon,amazon,sumitomo-electric,住友電気工業,0.5
+costco,costco,japan-tobacco,JT,0.5
+costco,costco,pepsico,PepsiCo,0.5
+costco,costco,procter-and-gamble,Procter Gamble,0.5
+costco,costco,walmart,walmart,1.0
+costco,costco,ito-yokado,イトーヨーカドー,0.5
+costco,costco,seven-eleven,セブンイレブン,0.5
+google,google,kddi,KDDI,0.5
+google,google,walt-disney,Walt Disney,0.5
+google,google,meta,meta,1.0
+google,google,netflix,netflix,0.5
+google,google,softbank,ソフトバンク,0.5
+google,google,softbank-group,ソフトバンクグループ,0.5
+google,google,recruit,リクルート,1.0
+intel,intel,micron-technology,Micron Technology,1.0
+intel,intel,nec,NEC,0.5
+intel,intel,oracle,Oracle,0.5
+intel,intel,palantir-technologies,Palantir Technologies,0.5
+intel,intel,sap,SAP,0.5
+intel,intel,tsmc,TSMC,1.0
+intel,intel,microsoft,microsoft,0.5
+intel,intel,kioxia-holdings,キオクシア,1.0
+intel,intel,keyence,キーエンス,0.5
+intel,intel,murata-manufacturing,村田製作所,0.5
+intel,intel,tokyo-electron,東京エレクトロン,0.5
+meta,meta,walt-disney,Walt Disney,0.5
+meta,meta,netflix,netflix,0.5
+meta,meta,softbank,ソフトバンク,0.5
+meta,meta,softbank-group,ソフトバンクグループ,0.5
+meta,meta,recruit,リクルート,1.0
+microsoft,microsoft,nec,NEC,0.5
+microsoft,microsoft,oracle,Oracle,1.0
+microsoft,microsoft,palantir-technologies,Palantir Technologies,1.0
+microsoft,microsoft,sap,SAP,0.5
+microsoft,microsoft,tsmc,TSMC,0.5
+microsoft,microsoft,murata-manufacturing,村田製作所,0.5
+microsoft,microsoft,tokyo-electron,東京エレクトロン,0.5
+netflix,netflix,walt-disney,Walt Disney,1.0
+netflix,netflix,softbank,ソフトバンク,0.5
+netflix,netflix,softbank-group,ソフトバンクグループ,0.5
+netflix,netflix,recruit,リクルート,0.5
+visa,visa,wells-fargo,Wells Fargo,0.5
+sukiya,すき家,tesla,tesla,0.5
+sukiya,すき家,sumitomo-electric,住友電気工業,0.5
+mizuho,みずほ,msad-insurance-group,MS AD,0.5
+mizuho,みずほ,morgan-stanley,Morgan Stanley,0.5
+mizuho,みずほ,wells-fargo,Wells Fargo,0.5
+mizuho,みずほ,visa,visa,0.5
+mizuho,みずほ,smbc,三井住友,0.5
+mizuho,みずほ,tokio-marine,東京海上,0.5
+mizuho,みずほ,nomura,野村證券,0.5
+japan-post-bank,ゆうちょ銀行,jpmorgan-chase,JPMorgan Chase,0.5
+japan-post-bank,ゆうちょ銀行,msad-insurance-group,MS AD,0.5
+japan-post-bank,ゆうちょ銀行,morgan-stanley,Morgan Stanley,0.5
+japan-post-bank,ゆうちょ銀行,wells-fargo,Wells Fargo,0.5
+japan-post-bank,ゆうちょ銀行,visa,visa,0.5
+japan-post-bank,ゆうちょ銀行,mizuho,みずほ,1.0
+japan-post-bank,ゆうちょ銀行,smbc,三井住友,0.5
+japan-post-bank,ゆうちょ銀行,tokio-marine,東京海上,0.5
+japan-post-bank,ゆうちょ銀行,matsui,松井証券,0.5
+japan-post-bank,ゆうちょ銀行,nomura,野村證券,0.5
+advantest,アドバンテスト,asml,ASML,1.0
+advantest,アドバンテスト,broadcom,Broadcom,0.5
+advantest,アドバンテスト,cisco-systems,Cisco Systems,0.5
+advantest,アドバンテスト,ibm,IBM,0.5
+advantest,アドバンテスト,micron-technology,Micron Technology,0.5
+advantest,アドバンテスト,nec,NEC,0.5
+advantest,アドバンテスト,oracle,Oracle,0.5
+advantest,アドバンテスト,palantir-technologies,Palantir Technologies,0.5
+advantest,アドバンテスト,sap,SAP,0.5
+advantest,アドバンテスト,tsmc,TSMC,0.5
+advantest,アドバンテスト,intel,intel,0.5
+advantest,アドバンテスト,microsoft,microsoft,0.5
+advantest,アドバンテスト,kioxia-holdings,キオクシア,0.5
+advantest,アドバンテスト,canon,キヤノン,0.5
+advantest,アドバンテスト,keyence,キーエンス,0.5
+advantest,アドバンテスト,disco,ディスコ,1.0
+advantest,アドバンテスト,fujitsu,富士通,0.5
+advantest,アドバンテスト,murata-manufacturing,村田製作所,0.5
+advantest,アドバンテスト,tokyo-electron,東京エレクトロン,1.0
+aeon,イオン,alibaba,Alibaba,0.5
+aeon,イオン,home-depot,Home Depot,0.5
+aeon,イオン,amazon,amazon,0.5
+aeon,イオン,tesla,tesla,0.5
+aeon,イオン,sukiya,すき家,0.5
+aeon,イオン,oriental-land,オリエンタルランド,0.5
+aeon,イオン,denso,デンソー,0.5
+aeon,イオン,fastretailing,ファーストリテイリング,0.5
+aeon,イオン,bridgestone,ブリヂストン,0.5
+aeon,イオン,sumitomo-electric,住友電気工業,0.5
+ito-yokado,イトーヨーカドー,japan-tobacco,JT,0.5
+ito-yokado,イトーヨーカドー,pepsico,PepsiCo,0.5
+ito-yokado,イトーヨーカドー,procter-and-gamble,Procter Gamble,0.5
+ito-yokado,イトーヨーカドー,walmart,walmart,0.5
+oriental-land,オリエンタルランド,tesla,tesla,0.5
+oriental-land,オリエンタルランド,sukiya,すき家,0.5
+oriental-land,オリエンタルランド,sumitomo-electric,住友電気工業,0.5
+kioxia-holdings,キオクシア,micron-technology,Micron Technology,1.0
+kioxia-holdings,キオクシア,nec,NEC,0.5
+kioxia-holdings,キオクシア,oracle,Oracle,0.5
+kioxia-holdings,キオクシア,palantir-technologies,Palantir Technologies,0.5
+kioxia-holdings,キオクシア,sap,SAP,0.5
+kioxia-holdings,キオクシア,tsmc,TSMC,1.0
+kioxia-holdings,キオクシア,microsoft,microsoft,0.5
+kioxia-holdings,キオクシア,murata-manufacturing,村田製作所,0.5
+kioxia-holdings,キオクシア,tokyo-electron,東京エレクトロン,0.5
+canon,キヤノン,cisco-systems,Cisco Systems,0.5
+canon,キヤノン,ibm,IBM,0.5
+canon,キヤノン,micron-technology,Micron Technology,0.5
+canon,キヤノン,nec,NEC,0.5
+canon,キヤノン,oracle,Oracle,0.5
+canon,キヤノン,palantir-technologies,Palantir Technologies,0.5
+canon,キヤノン,sap,SAP,0.5
+canon,キヤノン,tsmc,TSMC,0.5
+canon,キヤノン,intel,intel,0.5
+canon,キヤノン,microsoft,microsoft,0.5
+canon,キヤノン,kioxia-holdings,キオクシア,0.5
+canon,キヤノン,keyence,キーエンス,0.5
+canon,キヤノン,disco,ディスコ,0.5
+canon,キヤノン,fujitsu,富士通,0.5
+canon,キヤノン,murata-manufacturing,村田製作所,0.5
+canon,キヤノン,tokyo-electron,東京エレクトロン,0.5
+keyence,キーエンス,micron-technology,Micron Technology,0.5
+keyence,キーエンス,nec,NEC,0.5
+keyence,キーエンス,oracle,Oracle,0.5
+keyence,キーエンス,palantir-technologies,Palantir Technologies,0.5
+keyence,キーエンス,sap,SAP,0.5
+keyence,キーエンス,tsmc,TSMC,0.5
+keyence,キーエンス,microsoft,microsoft,0.5
+keyence,キーエンス,kioxia-holdings,キオクシア,0.5
+keyence,キーエンス,murata-manufacturing,村田製作所,0.5
+keyence,キーエンス,tokyo-electron,東京エレクトロン,0.5
+KONAMI,コナミ,kddi,KDDI,0.5
+KONAMI,コナミ,TBS,TBS,0.5
+KONAMI,コナミ,walt-disney,Walt Disney,0.5
+KONAMI,コナミ,google,google,0.5
+KONAMI,コナミ,meta,meta,0.5
+KONAMI,コナミ,netflix,netflix,0.5
+KONAMI,コナミ,SEGA,セガ,1.0
+KONAMI,コナミ,softbank,ソフトバンク,0.5
+KONAMI,コナミ,softbank-group,ソフトバンクグループ,0.5
+KONAMI,コナミ,TX,テレ東,0.5
+KONAMI,コナミ,docomo,ドコモ,0.5
+KONAMI,コナミ,fujiTV,フジテレビ,0.5
+KONAMI,コナミ,recruit,リクルート,0.5
+KONAMI,コナミ,NINTENDO,任天堂,1.0
+KONAMI,コナミ,NTV,日テレ,0.5
+SEGA,セガ,kddi,KDDI,0.5
+SEGA,セガ,TBS,TBS,0.5
+SEGA,セガ,walt-disney,Walt Disney,0.5
+SEGA,セガ,google,google,0.5
+SEGA,セガ,meta,meta,0.5
+SEGA,セガ,netflix,netflix,0.5
+SEGA,セガ,softbank,ソフトバンク,0.5
+SEGA,セガ,softbank-group,ソフトバンクグループ,0.5
+SEGA,セガ,TX,テレ東,0.5
+SEGA,セガ,docomo,ドコモ,0.5
+SEGA,セガ,fujiTV,フジテレビ,0.5
+SEGA,セガ,recruit,リクルート,0.5
+seven-eleven,セブンイレブン,walmart,walmart,0.5
+SONY,ソニー,asml,ASML,0.5
+SONY,ソニー,broadcom,Broadcom,0.5
+SONY,ソニー,cisco-systems,Cisco Systems,0.5
+SONY,ソニー,ibm,IBM,0.5
+SONY,ソニー,micron-technology,Micron Technology,0.5
+SONY,ソニー,nec,NEC,0.5
+SONY,ソニー,oracle,Oracle,0.5
+SONY,ソニー,palantir-technologies,Palantir Technologies,0.5
+SONY,ソニー,sap,SAP,0.5
+SONY,ソニー,tsmc,TSMC,0.5
+SONY,ソニー,Uber,Uber,0.5
+SONY,ソニー,intel,intel,0.5
+SONY,ソニー,microsoft,microsoft,0.5
+SONY,ソニー,advantest,アドバンテスト,0.5
+SONY,ソニー,kioxia-holdings,キオクシア,0.5
+SONY,ソニー,canon,キヤノン,0.5
+SONY,ソニー,keyence,キーエンス,0.5
+SONY,ソニー,disco,ディスコ,0.5
+SONY,ソニー,fujitsu,富士通,0.5
+SONY,ソニー,murata-manufacturing,村田製作所,0.5
+SONY,ソニー,tokyo-electron,東京エレクトロン,0.5
+softbank,ソフトバンク,walt-disney,Walt Disney,0.5
+softbank,ソフトバンク,softbank-group,ソフトバンクグループ,1.0
+softbank-group,ソフトバンクグループ,walt-disney,Walt Disney,0.5
+daikin,ダイキン,general-electric,General Electric,0.5
+daikin,ダイキン,fanuc,ファナック,0.5
+daikin,ダイキン,fujikura,フジクラ,0.5
+daikin,ダイキン,mitsui-and-co,三井物産,0.5
+daikin,ダイキン,mitsubishi-corporation,三菱商事,0.5
+daikin,ダイキン,mitsubishi-heavy-industries,三菱重工,0.5
+daikin,ダイキン,mitsubishi-electric,三菱電機,0.5
+daikin,ダイキン,marubeni,丸紅,0.5
+daikin,ダイキン,itochu-corporation,伊藤忠,0.5
+daikin,ダイキン,sumitomo-corporation,住友商事,0.5
+daikin,ダイキン,toyota-tsusho,豊田通商,0.5
+EX,テレ朝,kddi,KDDI,0.5
+EX,テレ朝,TBS,TBS,1.0
+EX,テレ朝,walt-disney,Walt Disney,0.5
+EX,テレ朝,google,google,0.5
+EX,テレ朝,meta,meta,0.5
+EX,テレ朝,netflix,netflix,0.5
+EX,テレ朝,KONAMI,コナミ,0.5
+EX,テレ朝,SEGA,セガ,0.5
+EX,テレ朝,softbank,ソフトバンク,0.5
+EX,テレ朝,softbank-group,ソフトバンクグループ,0.5
+EX,テレ朝,TX,テレ東,1.0
+EX,テレ朝,docomo,ドコモ,0.5
+EX,テレ朝,fujiTV,フジテレビ,1.0
+EX,テレ朝,recruit,リクルート,0.5
+EX,テレ朝,NINTENDO,任天堂,0.5
+EX,テレ朝,NTV,日テレ,1.0
+TX,テレ東,kddi,KDDI,0.5
+TX,テレ東,walt-disney,Walt Disney,0.5
+TX,テレ東,google,google,0.5
+TX,テレ東,meta,meta,0.5
+TX,テレ東,netflix,netflix,0.5
+TX,テレ東,softbank,ソフトバンク,0.5
+TX,テレ東,softbank-group,ソフトバンクグループ,0.5
+TX,テレ東,docomo,ドコモ,0.5
+TX,テレ東,fujiTV,フジテレビ,1.0
+TX,テレ東,recruit,リクルート,0.5
+disco,ディスコ,ibm,IBM,0.5
+disco,ディスコ,micron-technology,Micron Technology,0.5
+disco,ディスコ,nec,NEC,0.5
+disco,ディスコ,oracle,Oracle,0.5
+disco,ディスコ,palantir-technologies,Palantir Technologies,0.5
+disco,ディスコ,sap,SAP,0.5
+disco,ディスコ,tsmc,TSMC,0.5
+disco,ディスコ,intel,intel,0.5
+disco,ディスコ,microsoft,microsoft,0.5
+disco,ディスコ,kioxia-holdings,キオクシア,0.5
+disco,ディスコ,keyence,キーエンス,0.5
+disco,ディスコ,fujitsu,富士通,0.5
+disco,ディスコ,murata-manufacturing,村田製作所,0.5
+disco,ディスコ,tokyo-electron,東京エレクトロン,1.0
+denso,デンソー,home-depot,Home Depot,0.5
+denso,デンソー,tesla,tesla,0.5
+denso,デンソー,sukiya,すき家,0.5
+denso,デンソー,oriental-land,オリエンタルランド,0.5
+denso,デンソー,fastretailing,ファーストリテイリング,0.5
+denso,デンソー,sumitomo-electric,住友電気工業,1.0
+TOYOTA,トヨタ,alibaba,Alibaba,0.5
+TOYOTA,トヨタ,home-depot,Home Depot,0.5
+TOYOTA,トヨタ,amazon,amazon,0.5
+TOYOTA,トヨタ,tesla,tesla,1.0
+TOYOTA,トヨタ,sukiya,すき家,0.5
+TOYOTA,トヨタ,aeon,イオン,0.5
+TOYOTA,トヨタ,oriental-land,オリエンタルランド,0.5
+TOYOTA,トヨタ,denso,デンソー,0.5
+TOYOTA,トヨタ,fastretailing,ファーストリテイリング,0.5
+TOYOTA,トヨタ,bridgestone,ブリヂストン,0.5
+TOYOTA,トヨタ,sumitomo-electric,住友電気工業,0.5
+docomo,ドコモ,kddi,KDDI,1.0
+docomo,ドコモ,walt-disney,Walt Disney,0.5
+docomo,ドコモ,google,google,0.5
+docomo,ドコモ,meta,meta,0.5
+docomo,ドコモ,netflix,netflix,0.5
+docomo,ドコモ,softbank,ソフトバンク,1.0
+docomo,ドコモ,softbank-group,ソフトバンクグループ,1.0
+docomo,ドコモ,fujiTV,フジテレビ,0.5
+docomo,ドコモ,recruit,リクルート,0.5
+fanuc,ファナック,general-electric,General Electric,0.5
+fanuc,ファナック,fujikura,フジクラ,0.5
+fanuc,ファナック,mitsui-and-co,三井物産,0.5
+fanuc,ファナック,mitsubishi-corporation,三菱商事,0.5
+fanuc,ファナック,mitsubishi-heavy-industries,三菱重工,1.0
+fanuc,ファナック,mitsubishi-electric,三菱電機,0.5
+fanuc,ファナック,marubeni,丸紅,0.5
+fanuc,ファナック,itochu-corporation,伊藤忠,0.5
+fanuc,ファナック,sumitomo-corporation,住友商事,0.5
+fanuc,ファナック,toyota-tsusho,豊田通商,0.5
+fastretailing,ファーストリテイリング,home-depot,Home Depot,0.5
+fastretailing,ファーストリテイリング,tesla,tesla,0.5
+fastretailing,ファーストリテイリング,sukiya,すき家,0.5
+fastretailing,ファーストリテイリング,oriental-land,オリエンタルランド,0.5
+fastretailing,ファーストリテイリング,sumitomo-electric,住友電気工業,0.5
+fujikura,フジクラ,general-electric,General Electric,0.5
+fujikura,フジクラ,mitsui-and-co,三井物産,1.0
+fujikura,フジクラ,mitsubishi-corporation,三菱商事,1.0
+fujikura,フジクラ,mitsubishi-heavy-industries,三菱重工,0.5
+fujikura,フジクラ,mitsubishi-electric,三菱電機,0.5
+fujikura,フジクラ,marubeni,丸紅,1.0
+fujikura,フジクラ,itochu-corporation,伊藤忠,1.0
+fujikura,フジクラ,sumitomo-corporation,住友商事,1.0
+fujikura,フジクラ,toyota-tsusho,豊田通商,1.0
+fujiTV,フジテレビ,kddi,KDDI,0.5
+fujiTV,フジテレビ,walt-disney,Walt Disney,0.5
+fujiTV,フジテレビ,google,google,0.5
+fujiTV,フジテレビ,meta,meta,0.5
+fujiTV,フジテレビ,netflix,netflix,0.5
+fujiTV,フジテレビ,softbank,ソフトバンク,0.5
+fujiTV,フジテレビ,softbank-group,ソフトバンクグループ,0.5
+fujiTV,フジテレビ,recruit,リクルート,0.5
+bridgestone,ブリヂストン,home-depot,Home Depot,0.5
+bridgestone,ブリヂストン,tesla,tesla,0.5
+bridgestone,ブリヂストン,sukiya,すき家,0.5
+bridgestone,ブリヂストン,oriental-land,オリエンタルランド,0.5
+bridgestone,ブリヂストン,denso,デンソー,1.0
+bridgestone,ブリヂストン,fastretailing,ファーストリテイリング,0.5
+bridgestone,ブリヂストン,sumitomo-electric,住友電気工業,1.0
+HONDA,ホンダ,alibaba,Alibaba,0.5
+HONDA,ホンダ,home-depot,Home Depot,0.5
+HONDA,ホンダ,McDonald,McDonald,0.5
+HONDA,ホンダ,NISSAN-US,NISSAN,1.0
+HONDA,ホンダ,Starbucks,Starbucks,0.5
+HONDA,ホンダ,TOYOTA-US,TOYOTA,1.0
+HONDA,ホンダ,amazon,amazon,0.5
+HONDA,ホンダ,tesla,tesla,1.0
+HONDA,ホンダ,sukiya,すき家,0.5
+HONDA,ホンダ,aeon,イオン,0.5
+HONDA,ホンダ,oriental-land,オリエンタルランド,0.5
+HONDA,ホンダ,denso,デンソー,0.5
+HONDA,ホンダ,TOYOTA,トヨタ,1.0
+HONDA,ホンダ,fastretailing,ファーストリテイリング,0.5
+HONDA,ホンダ,bridgestone,ブリヂストン,0.5
+HONDA,ホンダ,sumitomo-electric,住友電気工業,0.5
+HONDA,ホンダ,NISSAN,日産,1.0
+recruit,リクルート,walt-disney,Walt Disney,0.5
+recruit,リクルート,softbank,ソフトバンク,0.5
+recruit,リクルート,softbank-group,ソフトバンクグループ,0.5
+smbc,三井住友,wells-fargo,Wells Fargo,1.0
+smbc,三井住友,visa,visa,0.5
+smbc,三井住友,tokio-marine,東京海上,0.5
+mitsui-and-co,三井物産,sumitomo-corporation,住友商事,1.0
+mitsui-and-co,三井物産,toyota-tsusho,豊田通商,1.0
+mitsubishi-corporation,三菱商事,mitsui-and-co,三井物産,1.0
+mitsubishi-corporation,三菱商事,mitsubishi-heavy-industries,三菱重工,0.5
+mitsubishi-corporation,三菱商事,mitsubishi-electric,三菱電機,0.5
+mitsubishi-corporation,三菱商事,sumitomo-corporation,住友商事,1.0
+mitsubishi-corporation,三菱商事,toyota-tsusho,豊田通商,1.0
+mitsubishi-heavy-industries,三菱重工,mitsui-and-co,三井物産,0.5
+mitsubishi-heavy-industries,三菱重工,sumitomo-corporation,住友商事,0.5
+mitsubishi-heavy-industries,三菱重工,toyota-tsusho,豊田通商,0.5
+mitsubishi-electric,三菱電機,mitsui-and-co,三井物産,0.5
+mitsubishi-electric,三菱電機,mitsubishi-heavy-industries,三菱重工,0.5
+mitsubishi-electric,三菱電機,sumitomo-corporation,住友商事,0.5
+mitsubishi-electric,三菱電機,toyota-tsusho,豊田通商,0.5
+chugai-pharmaceutical,中外製薬,eli-lilly,Eli Lilly,1.0
+chugai-pharmaceutical,中外製薬,hoya,HOYA,0.5
+chugai-pharmaceutical,中外製薬,johnson-and-johnson,Johnson and Johnson,1.0
+chugai-pharmaceutical,中外製薬,merck,Merck,1.0
+chugai-pharmaceutical,中外製薬,novartis,Novartis,1.0
+chugai-pharmaceutical,中外製薬,unitedhealth,UnitedHealth,0.5
+chugai-pharmaceutical,中外製薬,takeda-pharmaceutical,武田薬品,0.5
+chugai-pharmaceutical,中外製薬,daiichi-sankyo,第一三共,1.0
+marubeni,丸紅,mitsui-and-co,三井物産,1.0
+marubeni,丸紅,mitsubishi-corporation,三菱商事,1.0
+marubeni,丸紅,mitsubishi-heavy-industries,三菱重工,0.5
+marubeni,丸紅,mitsubishi-electric,三菱電機,0.5
+marubeni,丸紅,sumitomo-corporation,住友商事,1.0
+marubeni,丸紅,toyota-tsusho,豊田通商,1.0
+NINTENDO,任天堂,kddi,KDDI,0.5
+NINTENDO,任天堂,TBS,TBS,0.5
+NINTENDO,任天堂,walt-disney,Walt Disney,0.5
+NINTENDO,任天堂,google,google,0.5
+NINTENDO,任天堂,meta,meta,0.5
+NINTENDO,任天堂,netflix,netflix,0.5
+NINTENDO,任天堂,SEGA,セガ,1.0
+NINTENDO,任天堂,softbank,ソフトバンク,0.5
+NINTENDO,任天堂,softbank-group,ソフトバンクグループ,0.5
+NINTENDO,任天堂,TX,テレ東,0.5
+NINTENDO,任天堂,docomo,ドコモ,0.5
+NINTENDO,任天堂,fujiTV,フジテレビ,0.5
+NINTENDO,任天堂,recruit,リクルート,0.5
+NINTENDO,任天堂,NTV,日テレ,0.5
+itochu-corporation,伊藤忠,mitsui-and-co,三井物産,1.0
+itochu-corporation,伊藤忠,mitsubishi-corporation,三菱商事,1.0
+itochu-corporation,伊藤忠,mitsubishi-heavy-industries,三菱重工,0.5
+itochu-corporation,伊藤忠,mitsubishi-electric,三菱電機,0.5
+itochu-corporation,伊藤忠,marubeni,丸紅,1.0
+itochu-corporation,伊藤忠,sumitomo-corporation,住友商事,1.0
+itochu-corporation,伊藤忠,toyota-tsusho,豊田通商,1.0
+sumitomo-corporation,住友商事,toyota-tsusho,豊田通商,1.0
+sumitomo-electric,住友電気工業,tesla,tesla,0.5
+daiwa,大和証券,goldman-sachs,Goldman Sachs,1.0
+daiwa,大和証券,hsbc,HSBC,0.5
+daiwa,大和証券,jpmorgan-chase,JPMorgan Chase,0.5
+daiwa,大和証券,msad-insurance-group,MS AD,0.5
+daiwa,大和証券,morgan-stanley,Morgan Stanley,1.0
+daiwa,大和証券,wells-fargo,Wells Fargo,0.5
+daiwa,大和証券,visa,visa,0.5
+daiwa,大和証券,mizuho,みずほ,0.5
+daiwa,大和証券,japan-post-bank,ゆうちょ銀行,0.5
+daiwa,大和証券,smbc,三井住友,0.5
+daiwa,大和証券,tokio-marine,東京海上,0.5
+daiwa,大和証券,matsui,松井証券,1.0
+daiwa,大和証券,nomura,野村證券,1.0
+fujitsu,富士通,ibm,IBM,1.0
+fujitsu,富士通,micron-technology,Micron Technology,0.5
+fujitsu,富士通,nec,NEC,1.0
+fujitsu,富士通,oracle,Oracle,0.5
+fujitsu,富士通,palantir-technologies,Palantir Technologies,0.5
+fujitsu,富士通,sap,SAP,0.5
+fujitsu,富士通,tsmc,TSMC,0.5
+fujitsu,富士通,intel,intel,0.5
+fujitsu,富士通,microsoft,microsoft,0.5
+fujitsu,富士通,kioxia-holdings,キオクシア,0.5
+fujitsu,富士通,keyence,キーエンス,0.5
+fujitsu,富士通,murata-manufacturing,村田製作所,0.5
+fujitsu,富士通,tokyo-electron,東京エレクトロン,0.5
+NTV,日テレ,kddi,KDDI,0.5
+NTV,日テレ,TBS,TBS,1.0
+NTV,日テレ,walt-disney,Walt Disney,0.5
+NTV,日テレ,google,google,0.5
+NTV,日テレ,meta,meta,0.5
+NTV,日テレ,netflix,netflix,0.5
+NTV,日テレ,SEGA,セガ,0.5
+NTV,日テレ,softbank,ソフトバンク,0.5
+NTV,日テレ,softbank-group,ソフトバンクグループ,0.5
+NTV,日テレ,TX,テレ東,1.0
+NTV,日テレ,docomo,ドコモ,0.5
+NTV,日テレ,fujiTV,フジテレビ,1.0
+NTV,日テレ,recruit,リクルート,0.5
+JAL,日本航空,general-electric,General Electric,0.5
+JAL,日本航空,daikin,ダイキン,0.5
+JAL,日本航空,fanuc,ファナック,0.5
+JAL,日本航空,fujikura,フジクラ,0.5
+JAL,日本航空,mitsui-and-co,三井物産,0.5
+JAL,日本航空,mitsubishi-corporation,三菱商事,0.5
+JAL,日本航空,mitsubishi-heavy-industries,三菱重工,0.5
+JAL,日本航空,mitsubishi-electric,三菱電機,0.5
+JAL,日本航空,marubeni,丸紅,0.5
+JAL,日本航空,itochu-corporation,伊藤忠,0.5
+JAL,日本航空,sumitomo-corporation,住友商事,0.5
+JAL,日本航空,toyota-tsusho,豊田通商,0.5
+NSC,日本製鉄,shin-etsu-chemical,信越化学,0.5
+NISSAN,日産,alibaba,Alibaba,0.5
+NISSAN,日産,home-depot,Home Depot,0.5
+NISSAN,日産,Starbucks,Starbucks,0.5
+NISSAN,日産,TOYOTA-US,TOYOTA,1.0
+NISSAN,日産,amazon,amazon,0.5
+NISSAN,日産,tesla,tesla,1.0
+NISSAN,日産,sukiya,すき家,0.5
+NISSAN,日産,aeon,イオン,0.5
+NISSAN,日産,oriental-land,オリエンタルランド,0.5
+NISSAN,日産,denso,デンソー,0.5
+NISSAN,日産,TOYOTA,トヨタ,1.0
+NISSAN,日産,fastretailing,ファーストリテイリング,0.5
+NISSAN,日産,bridgestone,ブリヂストン,0.5
+NISSAN,日産,sumitomo-electric,住友電気工業,0.5
+Hitachi,日立,general-electric,General Electric,0.5
+Hitachi,日立,daikin,ダイキン,0.5
+Hitachi,日立,fanuc,ファナック,0.5
+Hitachi,日立,fujikura,フジクラ,1.0
+Hitachi,日立,mitsui-and-co,三井物産,1.0
+Hitachi,日立,mitsubishi-corporation,三菱商事,1.0
+Hitachi,日立,mitsubishi-heavy-industries,三菱重工,0.5
+Hitachi,日立,mitsubishi-electric,三菱電機,0.5
+Hitachi,日立,marubeni,丸紅,1.0
+Hitachi,日立,itochu-corporation,伊藤忠,1.0
+Hitachi,日立,sumitomo-corporation,住友商事,1.0
+Hitachi,日立,JAL,日本航空,0.5
+Hitachi,日立,toyota-tsusho,豊田通商,1.0
+murata-manufacturing,村田製作所,nec,NEC,0.5
+murata-manufacturing,村田製作所,oracle,Oracle,0.5
+murata-manufacturing,村田製作所,palantir-technologies,Palantir Technologies,0.5
+murata-manufacturing,村田製作所,sap,SAP,0.5
+murata-manufacturing,村田製作所,tsmc,TSMC,0.5
+murata-manufacturing,村田製作所,tokyo-electron,東京エレクトロン,0.5
+tokyo-electron,東京エレクトロン,tsmc,TSMC,0.5
+tokio-marine,東京海上,wells-fargo,Wells Fargo,0.5
+tokio-marine,東京海上,visa,visa,0.5
+matsui,松井証券,msad-insurance-group,MS AD,0.5
+matsui,松井証券,morgan-stanley,Morgan Stanley,1.0
+matsui,松井証券,wells-fargo,Wells Fargo,0.5
+matsui,松井証券,visa,visa,0.5
+matsui,松井証券,mizuho,みずほ,0.5
+matsui,松井証券,smbc,三井住友,0.5
+matsui,松井証券,tokio-marine,東京海上,0.5
+matsui,松井証券,nomura,野村證券,1.0
+takeda-pharmaceutical,武田薬品,unitedhealth,UnitedHealth,0.5
+daiichi-sankyo,第一三共,eli-lilly,Eli Lilly,1.0
+daiichi-sankyo,第一三共,hoya,HOYA,0.5
+daiichi-sankyo,第一三共,johnson-and-johnson,Johnson and Johnson,1.0
+daiichi-sankyo,第一三共,merck,Merck,1.0
+daiichi-sankyo,第一三共,novartis,Novartis,1.0
+daiichi-sankyo,第一三共,unitedhealth,UnitedHealth,0.5
+daiichi-sankyo,第一三共,takeda-pharmaceutical,武田薬品,0.5
+nomura,野村證券,wells-fargo,Wells Fargo,0.5
+nomura,野村證券,visa,visa,0.5
+nomura,野村證券,smbc,三井住友,0.5
+nomura,野村證券,tokio-marine,東京海上,0.5

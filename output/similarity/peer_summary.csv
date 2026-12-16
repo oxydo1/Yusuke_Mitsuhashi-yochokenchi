@@ -1,0 +1,124 @@
+﻿file_name,keyword,ticker,sector,industry,n_industry_peers,n_sector_peers,weight_sum
+AMD,AMD,AMD,Technology,Semiconductors,6,19,15.5
+ANA,ANA,9202.T,Industrials,Airlines,1,14,8.0
+asml,ASML,ASML,Technology,Semiconductor Equipment & Materials,3,22,14.0
+abbvie,AbbVie,ABBV,Healthcare,Drug Manufacturers - General,7,3,8.5
+Adobe,Adobe,ADBE,Technology,Software - Application,2,23,13.5
+alibaba,Alibaba,BABA,Consumer Cyclical,Internet Retail,1,17,9.5
+Alphabet,Alphabet,GOOG,Communication Services,Internet Content & Information,2,14,9.0
+american-express,American Express,AXP,Financial Services,Credit Services,2,17,10.5
+Apple,Apple,AAPL,Technology,Consumer Electronics,1,24,13.0
+astrazeneca,AstraZeneca,AZN,Healthcare,Drug Manufacturers - General,7,3,8.5
+bank-of-america,Bank of America,BAC,Financial Services,Banks - Diversified,5,14,12.0
+berkshire-hathaway,Berkshire Hathaway,BRK-B,Financial Services,Insurance - Diversified,0,19,9.5
+broadcom,Broadcom,AVGO,Technology,Semiconductors,6,19,15.5
+Caterpillar,Caterpillar,CAT,Industrials,Farm & Heavy Construction Machinery,0,15,7.5
+Chevron,Chevron,CVX,Energy,Oil & Gas Integrated,2,0,2.0
+cisco-systems,Cisco Systems,CSCO,Technology,Communication Equipment,0,25,12.5
+coca-cola,Coca Cola,KO,Consumer Defensive,Beverages - Non-Alcoholic,1,6,4.0
+eli-lilly,Eli Lilly,LLY,Healthcare,Drug Manufacturers - General,7,3,8.5
+Exxon,Exxon,XOM,Energy,Oil & Gas Integrated,2,0,2.0
+general-electric,General Electric,GE,Industrials,Aerospace & Defense,0,15,7.5
+goldman-sachs,Goldman Sachs,GS,Financial Services,Capital Markets,4,15,11.5
+HONDA-US,HONDA,HMC,Consumer Cyclical,Auto Manufacturers,5,12,11.0
+hoya,HOYA,7741.T,Healthcare,Medical Instruments & Supplies,0,10,5.0
+hsbc,HSBC,HSBC,Financial Services,Banks - Diversified,5,14,12.0
+home-depot,Home Depot,HD,Consumer Cyclical,Home Improvement Retail,0,18,9.0
+ibm,IBM,IBM,Technology,Information Technology Services,2,23,13.5
+jpmorgan-chase,JPMorgan Chase,JPM,Financial Services,Banks - Diversified,5,14,12.0
+japan-tobacco,JT,2914.T,Consumer Defensive,Tobacco,0,7,3.5
+johnson-and-johnson,Johnson and Johnson,JNJ,Healthcare,Drug Manufacturers - General,7,3,8.5
+kddi,KDDI,9433.T,Communication Services,Telecom Services,3,14,10.0
+msad-insurance-group,MS AD,8725.T,Financial Services,Insurance - Property & Casualty,1,18,10.0
+Mastercard,Mastercard,MA,Financial Services,Credit Services,2,17,10.5
+McDonald,McDonald,MCD,Consumer Cyclical,Restaurants,2,16,10.0
+merck,Merck,MRK,Healthcare,Drug Manufacturers - General,7,3,8.5
+micron-technology,Micron Technology,MU,Technology,Semiconductors,6,19,15.5
+morgan-stanley,Morgan Stanley,MS,Financial Services,Capital Markets,4,15,11.5
+nec,NEC,6701.T,Technology,Information Technology Services,2,23,13.5
+NISSAN-US,NISSAN,NSANY,Consumer Cyclical,Auto Manufacturers,5,12,11.0
+NVIDIA,NVIDIA,NVDA,Technology,Semiconductors,6,19,15.5
+novartis,Novartis,NVS,Healthcare,Drug Manufacturers - General,7,3,8.5
+oracle,Oracle,ORCL,Technology,Software - Infrastructure,2,23,13.5
+palantir-technologies,Palantir Technologies,PLTR,Technology,Software - Infrastructure,2,23,13.5
+pepsico,PepsiCo,PEP,Consumer Defensive,Beverages - Non-Alcoholic,1,6,4.0
+procter-and-gamble,Procter Gamble,PG,Consumer Defensive,Household & Personal Products,0,7,3.5
+sap,SAP,SAP,Technology,Software - Application,2,23,13.5
+SBI,SBI証券,8473.T,Financial Services,Financial Conglomerates,0,19,9.5
+shell,Shell,SHEL,Energy,Oil & Gas Integrated,2,0,2.0
+Starbucks,Starbucks,SBUX,Consumer Cyclical,Restaurants,2,16,10.0
+TBS,TBS,9401.T,Communication Services,Broadcasting,4,13,10.5
+TOYOTA-US,TOYOTA,TM,Consumer Cyclical,Auto Manufacturers,5,12,11.0
+tsmc,TSMC,TSM,Technology,Semiconductors,6,19,15.5
+UFJ,UFJ,8306.T,Financial Services,Banks - Diversified,5,14,12.0
+Uber,Uber,UBER,Technology,Software - Application,2,23,13.5
+unitedhealth,UnitedHealth,UNH,Healthcare,Healthcare Plans,0,10,5.0
+walt-disney,Walt Disney,DIS,Communication Services,Entertainment,1,16,9.0
+wells-fargo,Wells Fargo,WFC,Financial Services,Banks - Diversified,5,14,12.0
+amazon,amazon,AMZN,Consumer Cyclical,Internet Retail,1,17,9.5
+costco,costco,COST,Consumer Defensive,Discount Stores,1,6,4.0
+google,google,GOOG,Communication Services,Internet Content & Information,2,14,9.0
+intel,intel,INTC,Technology,Semiconductors,6,19,15.5
+meta,meta,META,Communication Services,Internet Content & Information,3,14,10.0
+microsoft,microsoft,MSFT,Technology,Software - Infrastructure,2,23,13.5
+netflix,netflix,NFLX,Communication Services,Entertainment,1,16,9.0
+tesla,tesla,TSLA,Consumer Cyclical,Auto Manufacturers,6,12,12.0
+visa,visa,V,Financial Services,Credit Services,2,17,10.5
+walmart,walmart,WMT,Consumer Defensive,Discount Stores,1,6,4.0
+sukiya,すき家,7550.T,Consumer Cyclical,Restaurants,2,16,10.0
+mizuho,みずほ,8411.T,Financial Services,Banks - Regional,1,18,10.0
+japan-post-bank,ゆうちょ銀行,7182.T,Financial Services,Banks - Regional,1,18,10.0
+advantest,アドバンテスト,6857.T,Technology,Semiconductor Equipment & Materials,3,22,14.0
+aeon,イオン,8267.T,Consumer Cyclical,Department Stores,0,18,9.0
+ito-yokado,イトーヨーカドー,3382.T,Consumer Defensive,Grocery Stores,0,6,3.0
+oriental-land,オリエンタルランド,4661.T,Consumer Cyclical,Leisure,0,18,9.0
+kioxia-holdings,キオクシア,285A.T,Technology,Semiconductors,6,19,15.5
+canon,キヤノン,7751.T,Technology,Computer Hardware,0,25,12.5
+keyence,キーエンス,6861.T,Technology,Scientific & Technical Instruments,0,25,12.5
+KONAMI,コナミ,9766.T,Communication Services,Electronic Gaming & Multimedia,2,15,9.5
+SEGA,セガ,6460.T,Communication Services,Electronic Gaming & Multimedia,2,15,9.5
+seven-eleven,セブンイレブン,3382.T,Consumer Defensive,Grocery Stores,0,6,3.0
+SONY,ソニー,6758.T,Technology,Consumer Electronics,1,24,13.0
+softbank,ソフトバンク,9434.T,Communication Services,Telecom Services,3,14,10.0
+softbank-group,ソフトバンクグループ,9984.T,Communication Services,Telecom Services,3,14,10.0
+daikin,ダイキン,6367.T,Industrials,Building Products & Equipment,0,15,7.5
+EX,テレ朝,9409.T,Communication Services,Broadcasting,4,13,10.5
+TX,テレ東,9413.T,Communication Services,Broadcasting,4,13,10.5
+disco,ディスコ,6146.T,Technology,Semiconductor Equipment & Materials,3,22,14.0
+denso,デンソー,6902.T,Consumer Cyclical,Auto Parts,2,16,10.0
+TOYOTA,トヨタ,7203.T,Consumer Cyclical,Auto Manufacturers,5,12,11.0
+docomo,ドコモ,9432.T,Communication Services,Telecom Services,3,14,10.0
+fanuc,ファナック,6954.T,Industrials,Specialty Industrial Machinery,1,14,8.0
+fastretailing,ファーストリテイリング,9983.T,Consumer Cyclical,Apparel Retail,0,18,9.0
+fujikura,フジクラ,5803.T,Industrials,Conglomerates,7,8,11.0
+fujiTV,フジテレビ,4676.T,Communication Services,Broadcasting,4,13,10.5
+bridgestone,ブリヂストン,5108.T,Consumer Cyclical,Auto Parts,2,16,10.0
+HONDA,ホンダ,7267.T,Consumer Cyclical,Auto Manufacturers,5,12,11.0
+recruit,リクルート,6098.T,Communication Services,Internet Content & Information,3,14,10.0
+smbc,三井住友,8316.T,Financial Services,Banks - Diversified,5,14,12.0
+mitsui-and-co,三井物産,8031.T,Industrials,Conglomerates,7,8,11.0
+mitsubishi-corporation,三菱商事,8058.T,Industrials,Conglomerates,7,8,11.0
+mitsubishi-heavy-industries,三菱重工,7011.T,Industrials,Specialty Industrial Machinery,1,14,8.0
+mitsubishi-electric,三菱電機,6503.T,Industrials,Electrical Equipment & Parts,0,15,7.5
+chugai-pharmaceutical,中外製薬,4519.T,Healthcare,Drug Manufacturers - General,7,3,8.5
+marubeni,丸紅,8002.T,Industrials,Conglomerates,7,8,11.0
+NINTENDO,任天堂,7974.T,Communication Services,Electronic Gaming & Multimedia,2,15,9.5
+itochu-corporation,伊藤忠,8001.T,Industrials,Conglomerates,7,8,11.0
+sumitomo-corporation,住友商事,8053.T,Industrials,Conglomerates,7,8,11.0
+sumitomo-electric,住友電気工業,5802.T,Consumer Cyclical,Auto Parts,2,16,10.0
+shin-etsu-chemical,信越化学,4063.T,Basic Materials,Chemicals,0,1,0.5
+daiwa,大和証券,8601.T,Financial Services,Capital Markets,4,15,11.5
+fujitsu,富士通,6702.T,Technology,Information Technology Services,2,23,13.5
+NTV,日テレ,9404.T,Communication Services,Broadcasting,4,13,10.5
+JAL,日本航空,9201.T,Industrials,Airlines,1,14,8.0
+NSC,日本製鉄,5401.T,Basic Materials,Steel,0,1,0.5
+NISSAN,日産,7201.T,Consumer Cyclical,Auto Manufacturers,5,12,11.0
+Hitachi,日立,6501.T,Industrials,Conglomerates,7,8,11.0
+murata-manufacturing,村田製作所,6981.T,Technology,Electronic Components,0,25,12.5
+tokyo-electron,東京エレクトロン,8035.T,Technology,Semiconductor Equipment & Materials,3,22,14.0
+tokio-marine,東京海上,8766.T,Financial Services,Insurance - Property & Casualty,1,18,10.0
+matsui,松井証券,8628.T,Financial Services,Capital Markets,4,15,11.5
+takeda-pharmaceutical,武田薬品,4502.T,Healthcare,Drug Manufacturers - Specialty & Generic,0,10,5.0
+daiichi-sankyo,第一三共,4568.T,Healthcare,Drug Manufacturers - General,7,3,8.5
+toyota-tsusho,豊田通商,8015.T,Industrials,Conglomerates,7,8,11.0
+nomura,野村證券,8604.T,Financial Services,Capital Markets,4,15,11.5

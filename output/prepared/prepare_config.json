@@ -1,0 +1,22 @@
+{
+  "model": {
+    "context_events": 128,
+    "n_estimators": 4,
+    "random_state": 42,
+    "torch_threads": 6,
+    "max_query_rows": 20,
+    "n_preprocessing_jobs": 4
+  },
+  "detector": {
+    "fft": 720,
+    "alpha": 0.000925925925925926,
+    "warmup": 2160,
+    "threshold": 3.0,
+    "recovery": 1.5
+  },
+  "peer": {
+    "lam": 0.1
+  },
+  "candidate_events": 212,
+  "complete_teacher_events": 191
+}

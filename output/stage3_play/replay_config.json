@@ -1,0 +1,17 @@
+{
+  "trade": {
+    "initial_capital": 4800000.0,
+    "share": 0.125,
+    "profit_target": NaN,
+    "deadline_days": 60,
+    "prior_volume_share": 0.01,
+    "costs": {
+      "fee_oneway": 0.001,
+      "fx_oneway": 0.0005,
+      "borrow_rate": 0.03
+    }
+  },
+  "prepared_data": {
+    "directory": "/mnt/c/ゼミ/12_16/output/stage2_predict"
+  }
+}
