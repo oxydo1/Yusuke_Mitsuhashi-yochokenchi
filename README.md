@@ -80,4 +80,3 @@ python -m src.run --stage play    --run-name stage3_play    --prepared-name stag
 | `output/` | 計算済みの結果と類似度 |
 | `readme_material/` | データ取得用スクリプト（業種ラベル・株価・市場データ）と、計測し直し用スクリプト |
 
-データ取得用スクリプトのうちFMPを使うものは、APIキー（`APIkey` ファイル）が必要です。このフォルダには入れていないので、使うときは元のフォルダからコピーしてください。
