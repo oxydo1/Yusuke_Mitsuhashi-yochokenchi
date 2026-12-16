@@ -29,7 +29,20 @@ pip install "torch==2.14.1+cpu" --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 ```
 
-TabPFNの重み（`tabpfn_3_5/tabpfn-v3.5-20260909.safetensors`）は同梱済みです。
+### TabPFNの重みのダウンロード
+
+重みのファイル（約840MB）はGitHubの容量制限を超えるため、リポジトリには入っていません。
+次のどちらかの方法でダウンロードし、`tabpfn_3_5/` の直下に置いてください。
+
+- ブラウザから：<https://huggingface.co/Prior-Labs/tabpfn_3_5/blob/main/tabpfn-v3.5-20260909.safetensors> を開き、ダウンロードボタンから保存する
+- コマンドで（このフォルダで実行）：
+  ```bash
+  wget -O tabpfn_3_5/tabpfn-v3.5-20260909.safetensors \
+    https://huggingface.co/Prior-Labs/tabpfn_3_5/resolve/main/tabpfn-v3.5-20260909.safetensors
+  ```
+
+置いたあと、`tabpfn_3_5/tabpfn-v3.5-20260909.safetensors` というファイル名になっていることを確認してください（名前が違うと predict で「TabPFN 3.5の重みがありません」と表示されます）。
+HuggingFaceでログインや利用条件への同意を求められた場合は、ブラウザでHuggingFaceにログインし、同意してからダウンロードしてください。
 
 ## 実行方法
 
